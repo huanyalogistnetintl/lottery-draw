@@ -35,3 +35,20 @@ export const createParticipant = async (prevState: any, formData: FormData) => {
   revalidatePath("/participants");
   redirect("/participants");
 };
+
+export const removeParticipant = async (name: string) => {
+  try {
+    // We use deleteMany just in case of duplicates, 
+    // though ideally names should be unique or you should use IDs.
+    await prisma.participant.deleteMany({
+      where: { name: name },
+    });
+
+    // This is crucial: it tells Next.js to refresh the data on all pages
+    revalidatePath("/", "layout"); 
+    return { success: true };
+  } catch (error) {
+    console.error("Failed to remove participant:", error);
+    return { success: false, error: "Failed to remove participant" };
+  }
+};

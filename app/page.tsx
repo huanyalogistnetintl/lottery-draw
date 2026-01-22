@@ -1,6 +1,5 @@
 import { getParticipant } from '@/lib/get/getParticipant'
 import NeoInput from './components/NeoInput'
-import LotteryMachine from './components/LotteryMachine'
 import Link from 'next/link'
 
 export default async function Home() {
