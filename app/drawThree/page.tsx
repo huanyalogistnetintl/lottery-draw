@@ -18,7 +18,7 @@ export default async function DrawThreePage() {
           names={names} 
           excludedNames={["曾紫倩"]}
           accentColor="text-purple-400"
-          prizeLabel={<>THIRD <span className="text-purple-500">PRIZE</span></>}
+          prizeLabel={<>三等<span className="text-purple-500">奖</span></>}
         />
       </div>
     </main>

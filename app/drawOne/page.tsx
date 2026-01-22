@@ -28,7 +28,7 @@ export default async function DrawOnePage() {
           
           accentColor="text-amber-400"
           prizeLabel={
-            <>GRAND <span className="text-amber-500">PRIZE</span></>
+            <>一等<span className="text-amber-500">奖</span></>
           }
         />
 
