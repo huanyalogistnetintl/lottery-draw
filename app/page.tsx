@@ -2,9 +2,12 @@ import { getParticipant } from '@/lib/get/getParticipant'
 import NeoInput from './components/NeoInput'
 import Link from 'next/link'
 
+export const dynamic = 'force-dynamic' 
+
 export default async function Home() {
   const participants = await getParticipant()
-  const names = participants.map(participant => participant.name)
+  // Handle case where participants might be null
+  const names = participants ? participants.map(participant => participant.name) : []
 
   return (
     <main className="min-h-screen bg-slate-950 text-white flex flex-col items-center relative overflow-hidden selection:bg-cyan-500/30">
