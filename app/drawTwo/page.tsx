@@ -16,7 +16,7 @@ export default async function DrawTwoPage() {
       <div className="container mx-auto px-4 py-20 flex flex-col items-center z-10">
         <LotteryMachine 
           names={names} 
-          excludedNames={["曾紫倩"]} // <--- SHE CANNOT WIN HERE EITHER
+          excludedNames={["雷海建"]} // <--- SHE CANNOT WIN HERE EITHER
           accentColor="text-blue-400"
           prizeLabel={<>二等<span className="text-blue-500">奖</span></>}
         />

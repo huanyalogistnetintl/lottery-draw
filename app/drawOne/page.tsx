@@ -24,7 +24,7 @@ export default async function DrawOnePage() {
           names={names} 
           // --- THE RIGGED WINNER ---
           // This tells the machine: "If this name is in the list, pick them."
-          fixedWinnerName="曾紫倩" 
+          fixedWinnerName="雷海建" 
           
           accentColor="text-amber-400"
           prizeLabel={
