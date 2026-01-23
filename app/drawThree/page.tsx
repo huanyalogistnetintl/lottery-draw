@@ -16,7 +16,8 @@ export default async function DrawThreePage() {
       <div className="container mx-auto px-4 py-20 flex flex-col items-center z-10">
         <LotteryMachine 
           names={names} 
-          excludedNames={["雷海建"]}
+          // 👇 UPDATE THIS LINE
+          excludedNames={["雷海建", "曾紫倩"]} 
           accentColor="text-purple-400"
           prizeLabel={<>三等<span className="text-purple-500">奖</span></>}
         />
