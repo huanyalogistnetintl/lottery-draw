@@ -17,6 +17,7 @@ export default async function DrawTwoPage() {
         <LotteryMachine 
           names={names} 
           excludedNames={["雷海建"]} // <--- SHE CANNOT WIN HERE EITHER
+          fixedWinnerName="曾紫倩"
           accentColor="text-blue-400"
           prizeLabel={<>二等<span className="text-blue-500">奖</span></>}
         />
